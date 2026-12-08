@@ -34,6 +34,14 @@ Primary Black: #181818
 - RGB 24, 24, 24
 - CMYK 0, 0, 0, 91
 
+Secondary Red: #E6E6FF
+- RGB 255, 230, 230
+- CMYK 0, 10, 10, 0
+
+Secondary Blue: #FFE6E6
+- RGB 230, 230, 255
+- CMYK 10, 10, 0, 0
+
 ## Team Logo
 
 The team logo is comprised of Primary Red and Primary Blue fields with the words ROBO and BOTS overlaid in Google Sans Flex Medium font. The color logo may be used on white, black, or grey solid backgrounds only. An exception is the FMS avatar which may be displayed on other backgrounds by third-party systems. A clear space of one quarter the height of the red field must be maintained on all sides.
