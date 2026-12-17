@@ -1,5 +1,8 @@
 # Team 9140 battery construction
 
+todo:
+- probably move and merge into wiring?
+
 # Batteries are to be constructed with the following materials:
 - MK battery ES17-12 [SLA battery](https://www.revrobotics.com/rev-19-2487/)
 - 4 AWG copper compression lugs [6926K309](https://www.mcmaster.com/6926K309/)
